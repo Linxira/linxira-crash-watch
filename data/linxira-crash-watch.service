@@ -1,6 +1,6 @@
 [Unit]
 Description=Linxira crash watch (coredump capture and notification)
-Documentation=https://github.com/Linxira-OS/linxira-crash-watch
+Documentation=https://github.com/Linxira/linxira-crash-watch
 After=default.target
 
 [Service]
